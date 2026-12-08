@@ -43,6 +43,8 @@ jobs:
         with:
           name: BlueLoop-mac
           path: BlueLoop-mac.tar.gz
+          # (Kept a day: a run's Mac build is fetched straight after, and storage is billed for as long as it is kept.)
+          retention-days: 1
       - name: Commit screenshot
         run: |
           git config user.name 'github-actions[bot]'
